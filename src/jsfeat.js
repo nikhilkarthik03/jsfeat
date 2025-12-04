@@ -3,4 +3,4 @@
  */
 
 // namespace ?
-var jsfeat = jsfeat || { REVISION: 'ALPHA' };
+var jsfeat = jsfeat || { REVISION: "ALPHA" };

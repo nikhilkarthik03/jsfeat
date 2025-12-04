@@ -18,6 +18,8 @@
                 <file name="jsfeat_haar.js" />
                 <file name="jsfeat_bbf.js" />
                 <file name="jsfeat_export.js" />
+                <file name="jsfeat_scharr_deriv_float.js" />
+                <file name="jsfeat_optical_flow_lk_float.js" />
             </filelist>
         </concat>
     </target>
